@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pitar - Designer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com" defer></script>
+    <link rel="stylesheet" href="porto.css" />
+  </head>
+  <body class="bg-white text-gray-800 font-sans">
+    <!-- Navbar -->
+    <nav
+      role="navigation"
+      class="fixed top-0 left-0 w-full bg-white shadow z-40 flex justify-between items-center px-6"
+    >
+      <div class="flex items-center gap-4">
+        <h1 class="text-lg font-bold text-indigo-600">Dzaxz</h1>
+      </div>
+      <div>
+        <button
+          id="menu-btn"
+          class="p-2 text-2xl text-gray-700"
+          aria-label="Open menu"
+          aria-controls="offcanvas"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
+      </div>
+    </nav>
+
+    <!-- Overlay -->
+    <div
+      id="overlay"
+      class="fixed inset-0 bg-black/50 opacity-0 pointer-events-none transition-opacity z-50"
+    ></div>
+
+    <!-- Offcanvas menu -->
+    <aside id="offcanvas" class="offcanvas" aria-hidden="true">
+      <button
+        id="close-btn"
+        class="text-2xl mb-6 text-white"
+        aria-label="Close menu"
+      >
+        &times;
+      </button>
+      <nav aria-label="Main menu" class="mt-4">
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skill</a>
+        <a href="#services">Skills That I Like</a>
+      </nav>
+    </aside>
+
+    <!-- Hero -->
+    <header
+      class="relative h-screen bg-cover bg-center flex flex-col justify-center items-center text-center px-4"
+      style="
+        background-image: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1205997f-ae9f-4ec8-acbc-a5fb76e93671.png');
+      "
+    >
+      <div
+        class="absolute inset-0 bg-black bg-opacity-60 backdrop-blur-sm"
+      ></div>
+      <div class="relative z-10 max-w-lg md:max-w-4xl">
+        <p
+          class="text-gray-300 uppercase tracking-widest text-lg mb-3 font-medium animate-left"
+        >
+          Welcome
+        </p>
+        <h1
+          class="text-white text-4xl md:text-6xl font-extrabold leading-tight animate-fadeIn"
+        >
+          Porto<span class="text-indigo-400">folio</span>
+        </h1>
+        <p
+          class="mt-2 text-gray-400 uppercase tracking-widest font-semibold text-xs md:text-sm animate-right"
+        >
+          Santri Akademi Teknologi Alhimmah
+        </p>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section
+      id="about"
+      class="bg-white py-16 px-6 max-w-7xl mx-auto grid md:grid-cols-3 gap-10 items-center"
+    >
+      <div class="md:col-span-1 flex justify-center md:justify-start">
+        <img
+          src="img/pa.png"
+          alt="Portrait"
+          class="rounded-lg shadow-lg object-cover w-64 h-64 animate-left"
+          onerror="this.onerror=null;this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8d62e9fe-25bb-4bde-86de-15cdcdaad20c.png';"
+        />
+      </div>
+
+      <div class="md:col-span-2 space-y-6 animate-right">
+        <h2 class="text-3xl font-bold">About Me</h2>
+        <p class="text-indigo-600 font-semibold uppercase tracking-widest mb-4">
+          Tentang Ku
+        </p>
+        <p class="text-gray-600 leading-relaxed max-w-xl">
+          Halo semua!, perkenalkan nama saya Afif Dzakir Musthofa, biasa
+          dipanggil Afif. Saya berasal dari Ngaliyan, Jatisobo, Jatipuro,
+          Karanganyar. Saat ini, saya sedang menempuh pendidikan di Akademi
+          Teknologi Alhimmah, tempat saya belajar tentang berbagai bidang IT,
+          seperti desain, coding, dan lainnya.
+          <br />
+          Saya sangat tertarik dengan dunia teknologi karena memberikan banyak
+          peluang untuk berkreasi dan berkembang. Keinginan saya adalah untuk
+          terus memperdalam pengetahuan dan keterampilan di bidang ini, agar
+          bisa memberikan dampak positif di masa depan.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-md">
+          <div>
+            <p class="uppercase text-gray-500 text-xs">NAME</p>
+            <p class="font-semibold">Afif Dzakir M</p>
+          </div>
+          <div>
+            <p class="uppercase text-gray-500 text-xs">EMAIL</p>
+            <p class="font-semibold">afifdm01@gmail.com</p>
+          </div>
+          <div>
+            <p class="uppercase text-gray-500 text-xs">UMUR</p>
+            <p class="font-semibold">16</p>
+          </div>
+          <div>
+            <p class="uppercase text-gray-500 text-xs">ALAMAT</p>
+            <p class="font-semibold">
+              Ngaliyan, Jatisobo, Jatipuro, Karanganyar
+            </p>
+          </div>
+          <div>
+            <p class="uppercase text-gray-500 text-xs">WHATSAPP</p>
+            <p class="font-semibold">0856 0158 3948</p>
+          </div>
+          <div>
+            <p class="uppercase text-gray-500 text-xs">INSTAGRAM</p>
+            <p class="font-semibold">@a.dzakir.m</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section
+      id="skills"
+      class="bg-gray-50 py-16 px-6 max-w-5xl mx-auto animate-fadeIn"
+    >
+      <h3 class="text-3xl font-bold mb-6 animate-down">My Skill</h3>
+      <p class="text-gray-600 mb-10 max-w-xl leading-relaxed animate-left">
+        Ini adalah skil yang aku pelajari selama sekolah di bidang IT, dan
+        menurutku di setiap materi pelajaran IT mesti ada susah senangnya, dan
+        berikut adalah pelajaran yang sudah pelajari selama saya sekolah di
+        bidang IT.
+      </p>
+
+      <div class="space-y-6 max-w-lg">
+        <div>
+          <div class="flex justify-between mb-1 font-semibold text-gray-700">
+            Design <span>90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-progress" style="--progress: 90%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 font-semibold text-gray-700">
+            Coding <span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-progress" style="--progress: 80%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 font-semibold text-gray-700">
+            3D <span>55%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-progress" style="--progress: 55%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 font-semibold text-gray-700">
+            Editing Video <span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-progress" style="--progress: 80%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 font-semibold text-gray-700">
+            Photography <span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-progress" style="--progress: 80%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 px-6 max-w-7xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-1 animate-down">
+        Skills That I Like
+      </h3>
+      <p
+        class="text-indigo-600 text-center uppercase tracking-widest font-semibold text-sm mb-12 animate-fadeIn"
+      >
+        Skill Yang Aku suka
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-10 max-w-5xl mx-auto text-center">
+        <div class="border rounded-xl p-8 service-card animate-up">
+          <h4 class="font-semibold text-xl mb-3">Design</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Saya tertarik dengan desain karena saya bisa mengekspresikan ide-ide
+            kreatif melalui gambar, warna, dan bentuk. Desain membantu saya
+            menyampaikan pesan dengan cara yang menarik dan mudah dipahami.
+          </p>
+        </div>
+
+        <div class="border rounded-xl p-8 service-card animate-up">
+          <h4 class="font-semibold text-xl mb-3">Photography</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Saya tertarik dengan fotografi karena melalui kamera, saya bisa
+            menangkap momen dan cerita dalam satu gambar. Fotografi memungkinkan
+            saya untuk melihat dunia dari perspektif yang berbeda dan
+            mengabadikan keindahan yang sering kali terlewatkan.
+          </p>
+        </div>
+
+        <div class="border rounded-xl p-8 service-card animate-up">
+          <h4 class="font-semibold text-xl mb-3">Editing</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Saya tertarik dengan editing video karena bisa menggabungkan gambar,
+            suara, dan efek untuk menghasilkan cerita yang lebih hidup dan
+            menarik. Editing membuat sebuah video jadi lebih rapi, jelas, dan
+            enak ditonton.
+          </p>
+        </div>
+
+        <div class="border rounded-xl p-8 service-card animate-up">
+          <h4 class="font-semibold text-xl mb-3">Coding</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Saya tertarik dengan coding karena bisa membuat program, website,
+            atau aplikasi yang bermanfaat. Dengan coding, saya bisa menuangkan
+            ide menjadi sesuatu yang nyata dan berguna.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tank you -->
+    <section
+      id="tank you"
+      class="relativi h-screen bg-cover bg-center flex flex-col justify-center items-center text-center px-4"
+    >
+      <div
+        class="absolute inset-0 bg-black bg-opacity-60 backdrop-blur-sm"
+      ></div>
+      <h1
+        class="text-white text-4xl md:text-6xl font-extrabold leading-tight animate-fadeIn"
+      >
+        Tank<span class="text-indigo-400"> You</span>
+      </h1>
+      <p
+        class="text-indigo-600 text-center uppercase tracking-widest font-semibold text-sm mb-12 animate-fadeIn"
+      >
+        Sudah Mampir
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col text-center animate-fadeIn">
+            <small class="block"
+              >&copy; Tugas Portofolio Simpel. All Rights Reserved.</small
+            >
+            <small class="block"
+              >Design by
+              <a href="https://instagram.com/a.dzakir.m">@a.dzakir.m</a>.</small
+            >
+            <ul class="mt-3">
+              <li>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="bi bi-tiktok"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Scripts -->
+    <script>
+      // IntersectionObserver for animations (reset when element leaves so it re-animates on re-entry)
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("show");
+            else entry.target.classList.remove("show");
+          });
+        },
+        { threshold: 0.18 }
+      );
+
+      document
+        .querySelectorAll(
+          ".animate-fadeIn, .animate-left, .animate-right, .animate-up, .animate-down, .skill-bar-progress"
+        )
+        .forEach((el) => observer.observe(el));
+
+      // Offcanvas menu behavior
+      const menuBtn = document.getElementById("menu-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const offcanvas = document.getElementById("offcanvas");
+      const overlay = document.getElementById("overlay");
+
+      function openMenu() {
+        offcanvas.classList.add("show");
+        overlay.classList.remove("pointer-events-none");
+        overlay.classList.add("opacity-100");
+        menuBtn.setAttribute("aria-expanded", "true");
+        offcanvas.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden"; // lock page scroll
+      }
+
+      function closeMenu() {
+        offcanvas.classList.remove("show");
+        overlay.classList.add("pointer-events-none");
+        overlay.classList.remove("opacity-100");
+        menuBtn.setAttribute("aria-expanded", "false");
+        offcanvas.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = ""; // unlock scroll
+      }
+
+      menuBtn.addEventListener("click", openMenu);
+      closeBtn.addEventListener("click", closeMenu);
+      overlay.addEventListener("click", closeMenu);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeMenu();
+      });
+
+      // Auto-close when clicking a link in the offcanvas (and let the anchor navigate)
+      Array.from(offcanvas.querySelectorAll("a")).forEach((a) => {
+        a.addEventListener("click", () => {
+          // small delay to allow anchor jump then close
+          closeMenu();
+        });
+      });
+    </script>
+  </body>
+</html>

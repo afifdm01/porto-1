@@ -1,0 +1,125 @@
+/* Prevent horizontal scroll on small screens */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100vw; overflow-x: hidden; margin: 0; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+/* Basic animations (initial state) */
+.animate-fadeIn,
+.animate-left,
+.animate-right,
+.animate-up,
+.animate-down,
+.skill-bar-progress {
+  opacity: 0;
+  filter: blur(10px);
+  transition: all 1s ease-out;
+}
+.animate-fadeIn { transform: scale(0.95); }
+.animate-left   { transform: translateX(-60px); }
+.animate-right  { transform: translateX(60px); }
+.animate-up     { transform: translateY(60px); }
+.animate-down   { transform: translateY(-60px); }
+
+/* Visible state */
+.show {
+  opacity: 1 !important;
+  transform: translateX(0) translateY(0) scale(1) !important;
+  filter: blur(0) !important;
+}
+
+/* Skill bar container + progress */
+.skill-bar {
+  background: #e6e7eb;
+  border-radius: 6px;
+  height: 8px;
+  overflow: hidden;
+}
+.skill-bar-progress {
+  position: relative;
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #2563eb);
+  border-radius: 6px;
+  width: 0;
+  transition: width 1.4s ease-out;
+}
+.skill-bar-progress.show { width: var(--progress); }
+.skill-bar-progress::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -40%;
+  height: 100%; width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+  animation: shimmer 2s infinite;
+  pointer-events: none;
+}
+@keyframes shimmer { 100% { left: 100%; } }
+
+/* Service cards hover */
+.service-card { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+.service-card:hover { transform: translateY(-6px) scale(1.02); box-shadow: 0 12px 30px rgba(15,23,42,0.12); }
+
+/* Offcanvas (use transform to avoid layout overflow) */
+.offcanvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 260px;
+  max-width: 85vw;
+  height: 100%;
+  background: #0f172a;
+  color: #e6eef8;
+  transform: translateX(-100%);
+  transition: transform 0.35s ease;
+  padding: 1.75rem 1rem;
+  z-index: 60;
+  will-change: transform;
+}
+.offcanvas.show { transform: translateX(0); }
+.offcanvas a { display:block; padding: .6rem 0; color: #cbd5e1; text-decoration: none; font-weight: 500; }
+.offcanvas a:hover { color: #fff; }
+
+/* Overlay to darken page when menu open (Tailwind classes also used) */
+/* small visual tweak for header spacing (so it doesn't hide content) */
+body { padding-top: 64px; } /* reserve space for fixed navbar height */
+nav[role="navigation"] { height: 64px; }
+
+footer {
+  padding: 1rem;
+  background-color: #0101017c;
+  color: white;
+}
+
+footer a {
+  color: var(--bg);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: white;
+}
+
+footer li {
+  list-style: none;
+  display: inline;
+  margin: 0.5rem;
+}
+
+.relativi {
+  background-color: #0f172a;
+}
+
+.relativi p {
+  color: #e6eef8;
+}
+
+.relativi h1 {
+    color: rgb(26, 137, 137);
+    text-shadow:
+      0 0 5px rgb(255, 255, 255),
+      0 0 10px rgb(255, 255, 255),
+      0 0 20px rgb(0, 174, 255),
+      0 0 40px rgb(255, 255, 255);
+    font-weight: bold;
+    margin-top: 2rem;
+    font-size: 90mc;
+    align-items: center;
+}
